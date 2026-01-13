@@ -1,0 +1,2 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+io.github.k8s.watcher.spring.config.K8sWatcherAutoConfiguration

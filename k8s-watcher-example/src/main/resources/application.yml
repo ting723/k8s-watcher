@@ -1,0 +1,23 @@
+k8s:
+  watcher:
+    enabled: true
+    leader-election:
+      enabled: true
+      name: k8s-watcher-example
+      lease-duration: 15s
+      renew-deadline: 10s
+      retry-period: 2s
+    resync-interval-seconds: 600
+    watch-all-namespaces: true
+    worker-threads: 4
+    event-queue-size: 10000
+    enable-metrics: false
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics

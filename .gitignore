@@ -1,0 +1,61 @@
+# Maven build output
+target/
+*/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.classpath
+.project
+
+# vscode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+*.out
+*.err
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Java files
+*.class
+*.jar
+*.war
+*.ear
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Maven
+.mvn/wrapper/maven-wrapper.properties
+
+# Testing
+*.surefire-report/
+*.failsafe-report/
+
+# Coverage
+jacoco.exec
+*.jacoco/
+
+# Documentation
+_site/
+*.asc
+
+# Misc
+.gitattributes
+.dockerignore
